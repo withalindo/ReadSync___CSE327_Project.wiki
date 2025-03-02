@@ -1,3 +1,5 @@
+# Software Requirements Specification <br> for <br> Library Management System
+
 
 ## Prepared by:
 
@@ -277,28 +279,6 @@ A Library Management System (LMS) is a software designed to make library operati
 * ISBN (International Standard Book Number):
 
 An International Standard Book Number (ISBN) is a unique 13-digit (or 10-digit for older books) identifier assigned to each edition and variation of a book. It is used globally to identify books and simplify inventory management, distribution, and sales.
- 
-
-
-
-
-
-
- 
-
- 
-
-
-
- 
-
-
-
-
-
-
-
-
 
 [Software_Requirements_Specification_Group_09.pdf](https://github.com/user-attachments/files/18971675/Software_Requirements_Specification_Group_09.pdf)
 
