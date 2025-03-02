@@ -17,6 +17,12 @@
 ### North South University
 ### Software Engineering (CSE - 327)
 ### February 25, 2025
+
+## Revision History
+| Revision | Date       | Author(s)             | Description |
+|:---------|:----------:|:---------------------:|-------------|
+| 1..0     | 25-02-2025 | Hasnat Karibul Islam  |             |
+| 1.1      | 02-03-2025 | Hasnat Karibul Islam  |             |
  
 
 
@@ -107,6 +113,184 @@ Operating environment for our library management is as listed below.
 
 * Back-end: PHP
 
+## 2.4 Constraints
+
+* The system that we develop must work in all kinds of operating environment.
+
+* We have to finish the project before 10th April, 2025.
+
+## 2.5 Assumptions
+
+* Users can understand English.
+
+* Users have devices that can access internet.
+
+* Users have a stable internet connection.
+
+* Users are habitual with the internet browsing the Web and visiting websites.
+
+* Librarians have minimum computer knowledge.
+
+# Chapter 3
+
+## Requirements 
+
+## 3.1 Functional Requirements
+
+
+
+1. **As a User**
+
+   **I want to** login securely
+
+   **so that** I can access my account and perform authorized actions.
+
+   ### Confirmation:
+
+   * The system will provide different login pages for librarian and members where they can enter their credentials (email and password or adminId and                   
+   password).
+
+   * The system will validate the credentials and grant access based on the user’s role (librarian or member).
+
+2.**As a librarian**
+
+   **I want to** add new books to keep the library inventory
+
+   **So that** I can keep the library inventory up to date.
+   ### Confirmation:
+
+   * The system will allow the librarian to add new books with an unique ISBN number.
+
+   * Books will be added to the system after checking the state and ISBN number of the book.
+
+3. **As a librarian**
+
+   **I want to** manage overdue books and fines
+
+   **so that** I can ensure timely returns and collect penalties.
+
+   ## Confirmation:
+
+   * The system will automatically calculate fines based on the number of days a book is overdue.
+
+   * Librarians can view a list of overdue books and the associated fines.
+
+   * The system will allow librarians to mark fines as paid once collected.
+
+4) **As a librarian**
+
+   **I want to** update or delete book details,
+
+   **so that** I can maintain accurate information about the library’s collection. 
+   ### Confirmation:
+
+   * The librarian can modify details such as title, author, or quantity.
+
+
+   * The librarian can delete a book from the inventory.
+
+5)**As a librarian**
+
+   **I want to** manage book categories and genres.
+   **So that** I can organize the library’s collection effectively.
+
+   ## Confirmation:
+
+   * The system will allow librarians to add, update, or delete book categories (e.g., Fiction, Non-Fiction, Science).
+
+   * Books can be assigned to one or more categories during addition or editing.
+
+   * Members can filter books by category when searching.
+
+6) **As a member**
+
+   **I want to** Register myself
+
+   **so that** I can be a member of this library management system.
+
+   ### Confirmation:
+
+   * The system will be allow users to register themselves.
+
+   * The member will be added to the system after get approved by the librarian.
+
+7) **As a member**
+
+     **I want to** search for books by title, author, category, or ISBN number 
+     **so that** I can find the books I need quickly. 
+
+   ### Confirmation:
+
+   * The system will display a search bar to enter criteria.
+
+   * Search results will show book details and availability status.
+
+   * If no books match the search, the system will notify the user.
+
+8) **As a member**
+
+   **I want to**return a book
+
+   **so that** I can avoid overdue fines.
+
+   ### Confirmation:
+
+   * The system will allow members to return books and update the availability status.
+
+   * If the book is returned late, the system will calculate and display the overdue fine.
+
+   * The system will send a confirmation message for the return.
+
+
+## 3.2 Non-functional Requirements
+
+### Performance Requirements:
+
+* The system must handle high number of users without experiencing failures.
+
+* Responses to any interaction should appear on the screen within 5 seconds.
+
+* Security Requirements:
+
+* The system will utilize a secure database.
+
+* Members can only read or write information (e.g., search for books, borrow books) but cannot edit or modify existing information (e.g., book records, member ac-counts).
+
+### Safety Requirements:
+
+* The system’s usage must not pose any harm to human users.
+
+# Chapter 4:
+
+## Appendix A
+
+## 4.1 Glossary
+
+* SRS (Software Requirements Specification):
+
+A Software Requirements Specification (SRS) is a detailed document that describes the functionality, performance, and constraints of a software system to be developed. It includes both functional requirements (what the system should do) and non-functional requirements (how the system should perform). The SRS serves as a blueprint for developers, testers, and stakeholders to ensure the system meets its intended goals.
+
+* LMS (Library Management System)
+
+A Library Management System (LMS) is a software designed to make library operations easier, such as book inventory management, member registration, borrowing and returning of books, and report generation. It provides a platform for librarians, members, and administrators to manage library resources efficiently.
+
+* ISBN (International Standard Book Number):
+
+An International Standard Book Number (ISBN) is a unique 13-digit (or 10-digit for older books) identifier assigned to each edition and variation of a book. It is used globally to identify books and simplify inventory management, distribution, and sales.
+ 
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+ 
 
 
 
