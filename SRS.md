@@ -1,285 +1,258 @@
-# Software Requirements Specification <br> for <br> Library Management System
+# Software Requirements Specification for Library Management System
 
+---
 
-## Prepared by:
+### Prepared by:
 
-1.	Hasnat Karibul Islam (2211275042)
+1. Hasnat Karibul Islam (2211275042)  
+2. Karma Sonam Rabgay (2233716042)  
+3. Raqibul Hasan (2022473642)  
+4. Anisha Ashfiya Alamgir (2211044642)
 
-2.	Karma Sonam Rabgay (2233716042)
+### Submitted to:  
+**Dr. Md Musfique Anwar**  
+**North South University**  
+**Software Engineering (CSE327)**  
+**February 25, 2025**
 
-3.	Raqibul Hasan (2022473642)
-
-4.	Anisha Ashfiya Alamgir (2211044642)
-
-
-
-
-### Submitted to : Dr. Md Musfique Anwar
-
-### North South University
-### Software Engineering (CSE - 327)
-### February 25, 2025
+---
 
 ## Revision History
-| Revision | Date       | Author(s)             | Description |
-|:---------|:----------:|:---------------------:|-------------|
-| 1..0     | 25-02-2025 | Hasnat Karibul Islam  |             |
-| 1.1      | 02-03-2025 | Hasnat Karibul Islam  |             |
- 
 
+| Revision | Date       | Author(s)             | Description     |
+|:--------:|:----------:|:---------------------:|-----------------|
+| 1.0      | 25-02-2025 | Hasnat Karibul Islam  | Initial Draft   |
+| 1.1      | 02-03-2025 | Hasnat Karibul Islam  | Minor Revisions |
+| 2.0      | 09-04-2025 | Hasnat Karibul Islam  | Major Revisions |
 
-# Chapter 1 
-## Introduction
+---
 
+# Chapter 1: Introduction
 
-### 1.1 Purpose
+## 1.1 Purpose
 
 The purpose of this document is to define the requirements for the development of a Library Management System (LMS). The system will automate and streamline library operations, including book inventory management, member registration, book borrowing and return, and report generation. This document will guide developers, testers, and stakeholders to ensure the system meets the desired functionality and performance levels.
 
-
-
 ## 1.2 Intended Audience
 
-* Developers
-
-* Testers
-
-* Project Manager
-
+- Developers  
+- Testers  
+- Project Manager
 
 ## 1.3 Intended Use
 
-* Developers: Developers can use this SRS to easily understand what the project is about which part they should focus more, which part to improve, find if there is any scope to add new features or functions for any upgrade.
-
-* Testers: Testers can use this SRS to test the software as required. This will make the testing more organized and as from the SRS testers can easily get the idea where to look and what error or bug they should be looking for.
-
-* Project Manager: Project managers can use SRS oversee the development pro-cess, manage timelines, and ensure alignment with business goals.
-
-
+- **Developers:** Can use this SRS to understand the project scope, prioritize features, and identify areas for future improvements or upgrades.  
+- **Testers:** Can utilize this SRS to structure the testing process efficiently and focus on critical functionalities and error-prone areas.  
+- **Project Manager:** Will use this document to oversee the development process, manage timelines, and ensure that the deliverables meet business goals.
 
 ## 1.4 Project Scope
 
-To summarise, the Library Management System is designed to simplify and sky-rocket library operations for librarians, members, and administrators. This is a completely new system that we will build from scratch, featuring tools to manage books, members, and transactions efficiently. The system will address the challenges faced by libraries in managing resources and providing seamless services to users. The Library Management System will:
+The Library Management System is designed to simplify and enhance library operations for librarians, members, and administrators. This is a new system built from scratch that will efficiently manage books, members, and transactions. The system will address common challenges in libraries and provide seamless user services.
 
-1. Librarians can easily add, update, and delete book records.
+The system will:
 
-2. Members can search for books, check availability, and borrow or return books online.
+1. Enable librarians to add, update, and delete book records.  
+2. Allow members to search for books, check availability, and borrow/return books online.  
+3. Offer remote access to library resources.  
+4. Support report generation for book inventory and borrowing history.
 
-3. Members can access the library’s resources from anywhere with an internet con-nection.
+### Objectives:
 
-4. Librarians can generate reports on book inventory, borrowing history.
+- To provide access to library resources and enhance user experience.  
+- To simplify library operations and reduce manual workload.
 
-## Objective of our system:
+### Goals:
 
-1. To provide access to library resources and enhance user experience.
-
-2. To make library operations easier and reduce manual 
-
-## workload Goals:
-
-1. To ensure efficient management of library resources.
-
-2. To provide seamless experience for members to borrow and return books.
+- Ensure efficient management of library resources.  
+- Provide a seamless experience for members to borrow and return books.
 
 ## 1.5 Risk Definition
 
-* System failure may result in loss of data or disruption of library service.
+- **System failure** may result in data loss or service disruption.  
+- **Unauthorized access** may lead to data breaches.  
+- **Performance issues** could create a negative user experience.
 
-* Unauthorized access to the system may breach member and book sensitive data.
+---
 
-* Ineffective system performance may result in a bad user experience.
+# Chapter 2: Overall Description
 
-
-# Chapter 2:
-
-We are going to build a web-based Library Management System to simplify library activities for librarians, members, and administrators. The system will include book and member management by librarians, searching, borrowing, and returning of books by users, and report generation features. It will be a new product developed from the ground up, which will bring efficiency and simplicity in managing library resources.
+We are going to build a web-based Library Management System to simplify library activities for librarians, members, and administrators. The system will include book and member management by librarians, searching, borrowing, and returning of books by users, and report generation features. It will be a new product developed from the ground up to bring efficiency and simplicity to library resource management.
 
 ## 2.1 User Classes and Characteristics
 
-The Library Management System is designed to help librarians, members, and admin-iterators manage library operations effectively. It is user-friendly, so anyone can utilize it for their library needs. this system will cater to two main user groups: Librarians: Administrators who manage the library’s
-operations. Members: Library users who borrow books and access their accounts.
+This system targets two main user groups:
+
+- **Admins:** Admins who manage the library’s operations.
+- **Users:** General users who borrow books and access their accounts.
+
+The system will be designed to be user-friendly and accessible to all users with basic computer knowledge.
 
 ## 2.2 User Needs
 
-Librarians will use the Library Management System to efficiently handle books, mem-bers, and transactions. They need the ability to add, update, and delete book records, track borrowing and returning activities, and generate reports for making informed de-cisions. Members will use the system to search for books, view availability, borrow or return books with ease. They also need to be notified for overdue books and penalties. Administrators will use the system to manage user roles, monitor system performance, and ensure seamless operations.
+- **Admins:** Need to manage book records, track transactions, and generate reports and Need to manage user roles, monitor system health, and ensure 
+    proper functionality.  
+- **Users:** Need to search, borrow, and return books easily, and receive overdue notifications.  
 
 ## 2.3 Operating Environment
 
-Operating environment for our library management is as listed below.
-
-* Operating System: Windows, Mac OS, Linux
-
-* Database: MySQL
-
-* Front-end: HTML, CSS, JavaScript
-
-* Back-end: PHP
+- **Operating System:** Windows, macOS, Linux  
+- **Database:** MySQL  
+- **Front-end:** HTML, CSS, JavaScript  
+- **Back-end:** PHP
 
 ## 2.4 Constraints
 
-* The system that we develop must work in all kinds of operating environment.
-
-* We have to finish the project before 10th April, 2025.
+- The system must run across all standard operating systems.  
+- The project must be completed by **April 10, 2025**.
 
 ## 2.5 Assumptions
 
-* Users can understand English.
+- Users can read and understand English.  
+- Users have internet-enabled devices.  
+- Users are familiar with basic web browsing.  
+- Librarians have basic computer skills.
 
-* Users have devices that can access internet.
+---
 
-* Users have a stable internet connection.
-
-* Users are habitual with the internet browsing the Web and visiting websites.
-
-* Librarians have minimum computer knowledge.
-
-# Chapter 3
-
-## Requirements 
+# Chapter 3: Requirements
 
 ## 3.1 Functional Requirements
 
-
-
-1. **As a User**
-
-   **I want to** login securely
-
-   **so that** I can access my account and perform authorized actions.
+1. **As a User/ admin,**  
+   I want to login securely  
+   **so that,** I can access my account and perform authorized actions.
 
    ### Confirmation:
+   - The system will provide different login pages for admin and users where they can enter their credentials (email and password or admin Id and password).
+   - The system will validate the credentials and grant access based on the user’s role (admin or user).
 
-   * The system will provide different login pages for librarian and members where they can enter their credentials (email and password or adminId and                   
-   password).
+2. **As an admin,**  
+   I want to add new books to keep the library inventory  
+   **So that,** I can keep the library inventory up to date.
 
-   * The system will validate the credentials and grant access based on the user’s role (librarian or member).
+   **Confirmation**
+   - The system will allow the librarian to add new books with an unique ISBN number.
+   - Books will be added to the system after checking the state and ISBN number of the book.
 
-2.**As a librarian**
+3. **As an admin,**  
+   I want to see the books name that was being requested by the user  
+   **so that,** I can add that requested books.
 
-   **I want to** add new books to keep the library inventory
+   **Confirmation**
+   - The system will show the requested book title to the admin.
+   - Admins can see the book names that was being requested by the users.
 
-   **So that** I can keep the library inventory up to date.
-   ### Confirmation:
+4. **As an admin,**  
+   I want an update panel where all the update functionalities,  
+   **so that,** I can maintain the library accurately. 
 
-   * The system will allow the librarian to add new books with an unique ISBN number.
+   **Confirmation:**
+   - The admins can access the update panel from the admin dashboard to maintain the library properly. 
 
-   * Books will be added to the system after checking the state and ISBN number of the book.
+5. **As an admin,**  
+   I want to update the Books title if required,  
+   **so that,** I can maintain the library properly.  
 
-3. **As a librarian**
+   **Confirmation:**
+   - The admins can update the books title after discussing with their hierarchy to maintain the library stock and library properly.
 
-   **I want to** manage overdue books and fines
+6. **As an admin,**  
+   I want to adjust the number of book copies if required,  
+   **so that,** I can maintain the library properly.  
 
-   **so that** I can ensure timely returns and collect penalties.
+   **Confirmation:**
+   - The admins can update the number of book copies after discussing with their hierarchy to maintain the library stock and library properly.
 
-   ## Confirmation:
+7. **As an admin,**  
+   I want to adjust the book price if required,  
+   **so that,** I can maintain the library properly.  
 
-   * The system will automatically calculate fines based on the number of days a book is overdue.
+   **Confirmation:**
+   - The admins can update the books price after discussing with their hierarchy to maintain the library properly
 
-   * Librarians can view a list of overdue books and the associated fines.
+8. **As an admin,**  
+   I want to manage book categories and genres  
+   **so that,** I can organize the library’s collection effectively. 
 
-   * The system will allow librarians to mark fines as paid once collected.
+   **Confirmation:**
+   - The system will allow librarians to add, update, or delete book categories.
+   - Books can be assigned to one or more categories during addition or editing.
 
-4) **As a librarian**
+9. **As a user,**  
+   I want Register myself  
+   **so that,** I can be a member of this library management system.
 
-   **I want to** update or delete book details,
+   **Confirmation:**
+   - The system will allow users to register themselves.
 
-   **so that** I can maintain accurate information about the library’s collection. 
-   ### Confirmation:
+10. **As a user,**  
+    I want to make a request for a book  
+    **so that,** I can get my desired books.
 
-   * The librarian can modify details such as title, author, or quantity.
+    **Confirmation:**
+    - The system will allow users to make requests for books.
 
+11. **As a user,**  
+    I want to Borrow books from the library  
+    **So that,** I can get books.
 
-   * The librarian can delete a book from the inventory.
+    **Confirmation:**
+    - The system will allow the users to borrow books from the library management system.
+    - Users can borrow books from the system’s **Borrow A Book** section.
 
-5)**As a librarian**
+12. **As a user,**  
+    I want to see the books that I have borrowed from the library  
+    **So that,** I KNOW which books I have to return
 
-   **I want to** manage book categories and genres.
-   **So that** I can organize the library’s collection effectively.
+    **Confirmation:**
+    - The system will display the books that the user has borrowed.
+    - The system will display the borrowed books result in the "Borrowed Books" section.
 
-   ## Confirmation:
+13. **As a user,**  
+    I want to return a book  
+    **so that,** I can avoid overdue fines.
 
-   * The system will allow librarians to add, update, or delete book categories (e.g., Fiction, Non-Fiction, Science).
-
-   * Books can be assigned to one or more categories during addition or editing.
-
-   * Members can filter books by category when searching.
-
-6) **As a member**
-
-   **I want to** Register myself
-
-   **so that** I can be a member of this library management system.
-
-   ### Confirmation:
-
-   * The system will be allow users to register themselves.
-
-   * The member will be added to the system after get approved by the librarian.
-
-7) **As a member**
-
-     **I want to** search for books by title, author, category, or ISBN number 
-     **so that** I can find the books I need quickly. 
-
-   ### Confirmation:
-
-   * The system will display a search bar to enter criteria.
-
-   * Search results will show book details and availability status.
-
-   * If no books match the search, the system will notify the user.
-
-8) **As a member**
-
-   **I want to**return a book
-
-   **so that** I can avoid overdue fines.
-
-   ### Confirmation:
-
-   * The system will allow members to return books and update the availability status.
-
-   * If the book is returned late, the system will calculate and display the overdue fine.
-
-   * The system will send a confirmation message for the return.
-
+    **Confirmation:**
+    - The system will allow members to return books and update the availability status.
+    - If the book is returned late, the system will calculate and display the overdue fine.
+    - The system will send a confirmation message for the return.
 
 ## 3.2 Non-functional Requirements
 
 ### Performance Requirements:
 
-* The system must handle high number of users without experiencing failures.
+- The system must handle a high number of users without failure.  
+- Responses should be returned within 5 seconds for any interaction.
 
-* Responses to any interaction should appear on the screen within 5 seconds.
+### Security Requirements:
 
-* Security Requirements:
-
-* The system will utilize a secure database.
-
-* Members can only read or write information (e.g., search for books, borrow books) but cannot edit or modify existing information (e.g., book records, member ac-counts).
+- The system will use a secure database with authentication and role-based access.  
+- Members will have limited access (searching, borrowing), while admins will have full CRUD privileges.
 
 ### Safety Requirements:
 
-* The system’s usage must not pose any harm to human users.
+- The system must not cause any physical harm or safety risk to its users.
 
-# Chapter 4:
+---
 
-## Appendix A
+# Chapter 4: Appendix A
 
 ## 4.1 Glossary
 
-* SRS (Software Requirements Specification):
+- **SRS (Software Requirements Specification):**  
+    A Software Requirements Specification (SRS) is a detailed document that describes the functionality, performance, and constraints of a software 
+    system to be developed. It includes both functional requirements (what the system should do) and non-functional requirements. The SRS serves as a blueprint for developers, testers, and stakeholders to ensure the system meets its intended goals.
 
-A Software Requirements Specification (SRS) is a detailed document that describes the functionality, performance, and constraints of a software system to be developed. It includes both functional requirements (what the system should do) and non-functional requirements (how the system should perform). The SRS serves as a blueprint for developers, testers, and stakeholders to ensure the system meets its intended goals.
+- **LMS (Library Management System):**  
+    A Library Management System (LMS) is a software designed to make library operations easier, such as book inventory management, member registration, 
+    borrowing and returning of books, and report generation. It provides a platform for librarians, members, and administrators to manage library 
+    resources efficiently.
 
-* LMS (Library Management System)
+- **ISBN (International Standard Book Number):**  
+    A globally recognized unique identifier for books, used in inventory and cataloguing systems.
 
-A Library Management System (LMS) is a software designed to make library operations easier, such as book inventory management, member registration, borrowing and returning of books, and report generation. It provides a platform for librarians, members, and administrators to manage library resources efficiently.
-
-* ISBN (International Standard Book Number):
-
-An International Standard Book Number (ISBN) is a unique 13-digit (or 10-digit for older books) identifier assigned to each edition and variation of a book. It is used globally to identify books and simplify inventory management, distribution, and sales.
-
-[Software_Requirements_Specification_Group_09.pdf](https://github.com/user-attachments/files/19730977/Software_Requirements_Specification_Group_09.pdf)
+---
 
 
+
+[Software_Requirements_Specification_Group_09.pdf](https://github.com/user-attachments/files/19760640/Software_Requirements_Specification_Group_09.pdf)
