@@ -3,11 +3,11 @@
 ## 1. Doxygen ([doxygen.nl](https://www.doxygen.nl))
 
 ### Usage:
-- I use Doxygen to document CSS files by embedding structured comments.
+- We use Doxygen to document CSS files by embedding structured comments.
 - It's especially useful when CSS is used together with HTML and JavaScript in multi-language projects.
 
 ### Advantages:
-- **Multi-Language Projects**: Works seamlessly with HTML, JS, and other languages alongside CSS.
+- **Multi-Language Projects**: Works seamlessly with HTML, JS, PHP, and other languages alongside CSS.
 - **Customizable Docs**: Generates detailed HTML and PDF documentation.
 - **Unified Docs**: Centralizes documentation across technologies in a single platform.
 
@@ -21,7 +21,7 @@
 ## 2. phpDocumentor ([phpdoc.org](https://www.phpdoc.org))
 
 ### Usage:
-- I use phpDocumentor to automatically generate documentation from structured comments in PHP files.
+- We use phpDocumentor to automatically generate documentation from structured comments in PHP files.
 
 ### Advantages:
 - **PHP-Specific**: Tailored for PHP projects, offering robust support.
