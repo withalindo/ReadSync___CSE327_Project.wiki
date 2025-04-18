@@ -139,5 +139,3 @@ As part of our development team, I am establishing the following coding standard
 * We log errors instead of displaying them directly.
 
 
-[Coding Standards.pdf](https://github.com/user-attachments/files/19058481/Coding.Standards.pdf)
-
