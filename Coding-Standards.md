@@ -8,7 +8,7 @@ As part of our development team, I am establishing the following coding standard
 # Frontend Coding Standards:
 ## HTML Coding Standards:
 ### File Names:
-* We use  camelCase..
+* We use  camelCase.
 * We void spaces, underscores.
 
 
