@@ -1,3 +1,5 @@
+
+
 # Coding Standards
 As part of our development team, I am establishing the following coding standards for frontend (HTML, CSS, JavaScript) and backend (PHP) to ensure consistency, readability, and maintainability in our projects. These guidelines will help us write cleaner, more efficient, and more secure code.
 
@@ -6,8 +8,8 @@ As part of our development team, I am establishing the following coding standard
 # Frontend Coding Standards:
 ## HTML Coding Standards:
 ### File Names:
-* We use lowercase letters and hyphens (-) to separate words.
-* We void spaces, underscores, or camelCase.
+* We use  camelCase..
+* We void spaces, underscores.
 
 
 ### Element Naming:
@@ -46,7 +48,7 @@ As part of our development team, I am establishing the following coding standard
 
 ## CSS Coding Standards:
 ### File Names:
-●	We use lowercase letters and hyphens (-).
+●	We use camelCase.
 ●	We keep file names short and meaningful.
 
 
@@ -58,7 +60,7 @@ As part of our development team, I am establishing the following coding standard
 ### Property Formatting & Order:
 * We write one property per line.
 * We use a space after colons (:).
-* We use hex codes for colors.
+* We use hex codes for colours.
 * We follow logical property ordering (position, box-model, typography, visual effects).
 
 
@@ -138,3 +140,4 @@ As part of our development team, I am establishing the following coding standard
 
 
 [Coding Standards.pdf](https://github.com/user-attachments/files/19058481/Coding.Standards.pdf)
+
