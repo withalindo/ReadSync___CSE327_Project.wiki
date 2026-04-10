@@ -1,3 +1,3 @@
 
-📑 [SRS PDF](https://github.com/withalindo/CSE327_Project_Repo/blob/main/Resource_Docs/Software_Requirements_Specification_Group_09.pdf)
+📑 [SRS PDF] [Software_Requirements_Specification_Group_09.pdf](https://github.com/user-attachments/files/26625476/Software_Requirements_Specification_Group_09.pdf)
 
